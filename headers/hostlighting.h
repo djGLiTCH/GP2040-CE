@@ -21,7 +21,7 @@
 // Default for HostLightingOptions.enabled; overridable per board config.
 // While disabled, every mode presents its stock USB descriptors.
 #ifndef HOST_LIGHTING_ENABLED
-#define HOST_LIGHTING_ENABLED 0
+#define HOST_LIGHTING_ENABLED 1
 #endif
 
 // Default XInput lighting mode, 1 for AUTO and 0 for OFF (Always On is chosen
@@ -35,7 +35,7 @@
 // Default for HostLightingOptions.allowKeyboardMappingChanges. While off,
 // HELLO omits SET_KEYBOARD_MAPPING and the board answers it as unsupported.
 #ifndef HOST_LIGHTING_ALLOW_KEYBOARD_MAPPING_CHANGES
-#define HOST_LIGHTING_ALLOW_KEYBOARD_MAPPING_CHANGES 0
+#define HOST_LIGHTING_ALLOW_KEYBOARD_MAPPING_CHANGES 1
 #endif
 
 // Report descriptor with one 64-byte input and one 64-byte output report and
