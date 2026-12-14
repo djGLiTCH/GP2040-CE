@@ -1,7 +1,7 @@
 [submodule "lib/tinyusb"]
 	path = lib/tinyusb
-	url = https://github.com/OpenStickCommunity/tinyusb.git
-	branch = gp2040/0.21-ctrl-timeout
+	url = https://github.com/djGLiTCH/tinyusb.git
+	branch = 20261214-rp2040-lost-packets
 [submodule "lib/pico_pio_usb"]
 	path = lib/pico_pio_usb
 	url = https://github.com/OpenStickCommunity/Pico-PIO-USB.git
